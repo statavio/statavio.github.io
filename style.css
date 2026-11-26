@@ -1,0 +1,62 @@
+/* Statavio site: Day · Test whites theme from brand/tokens.json */
+:root {
+  --bg: #F6F4EF;
+  --surface: #E9E5DB;
+  --rule: #D7D2C6;
+  --ink: #172D54;
+  --ink-2: #5C6779;
+  --red: #AA1729;
+}
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--ink);
+  font: 500 17px/1.6 "Archivo", system-ui, -apple-system, "Segoe UI", sans-serif;
+}
+a { color: var(--red); text-underline-offset: 3px; }
+a:hover { text-decoration-thickness: 2px; }
+.wrap { max-width: 760px; margin: 0 auto; padding: 0 20px; }
+
+header { border-bottom: 1px solid var(--rule); }
+header .wrap { display: flex; align-items: center; justify-content: space-between; gap: 16px; padding-top: 18px; padding-bottom: 18px; }
+.brand { display: flex; align-items: center; gap: 12px; text-decoration: none; color: var(--ink); }
+.brand img { width: 40px; height: 40px; }
+.wordmark { font-weight: 800; font-stretch: 125%; letter-spacing: .2em; font-size: 18px; }
+nav { display: flex; gap: 18px; flex-wrap: wrap; font-weight: 600; font-size: 15px; }
+nav a { color: var(--ink); text-decoration: none; }
+nav a[aria-current="page"], nav a:hover { color: var(--red); }
+
+main { padding: 48px 0 64px; }
+.kicker { font-weight: 700; text-transform: uppercase; letter-spacing: .12em; font-size: 13px; color: var(--red); margin: 0 0 10px; }
+h1 { font-weight: 800; font-stretch: 75%; font-size: clamp(34px, 7vw, 52px); line-height: 1.05; margin: 0 0 18px; }
+h2 { font-weight: 800; font-stretch: 75%; font-size: 26px; line-height: 1.2; margin: 40px 0 10px; }
+h3 { font-weight: 700; font-size: 18px; margin: 24px 0 6px; }
+p, ul { margin: 0 0 14px; }
+ul { padding-left: 22px; }
+li { margin-bottom: 6px; }
+.lede { font-size: 20px; color: var(--ink-2); max-width: 60ch; }
+.meta { color: var(--ink-2); font-size: 15px; }
+
+.cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(160px, 1fr)); gap: 12px; margin: 28px 0 8px; padding: 0; list-style: none; }
+.cards a { display: block; padding: 16px; background: var(--surface); border-radius: 10px; text-decoration: none; color: var(--ink); }
+.cards a:hover { outline: 2px solid var(--red); }
+.cards b { display: block; font-size: 15px; }
+.cards span { color: var(--ink-2); font-size: 14px; }
+
+.note { background: var(--surface); border-left: 4px solid var(--red); padding: 14px 16px; border-radius: 0 8px 8px 0; margin: 20px 0; }
+table { width: 100%; border-collapse: collapse; margin: 10px 0 18px; font-size: 15px; }
+th, td { text-align: left; vertical-align: top; padding: 10px 8px; border-bottom: 1px solid var(--rule); }
+th { font-weight: 700; }
+
+footer { border-top: 1px solid var(--rule); padding: 22px 0 40px; color: var(--ink-2); font-size: 14px; }
+footer .wrap { display: flex; flex-wrap: wrap; gap: 8px 20px; justify-content: space-between; }
+footer a { color: var(--ink-2); }
+
+@media (max-width: 520px) {
+  body { font-size: 16px; }
+  header .wrap { flex-direction: column; align-items: flex-start; }
+  main { padding-top: 32px; }
+  th, td { padding: 8px 4px; }
+}
